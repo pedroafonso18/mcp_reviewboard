@@ -1,0 +1,12 @@
+[project]
+name = "reviewboard-mcp"
+version = "0.1.0"
+description = "MCP server for ReviewBoard code review platform"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp==1.16",
+    "httpx>=0.27",
+    "pydantic-settings>=2.0",
+    "truststore>=0.9",
+]
